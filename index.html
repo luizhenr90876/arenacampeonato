@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animação e Interação</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="wrap" role="application"> aria-label="Aula 11
+        - Interatividade
+    <aside class="sidebar" aria-labelledby="menu-title">
+        <div class="menu-header">
+            <div class="logo" aria-hidden="true">A11</div>
+            <div>
+                <div class="title" id="menu-
+                title">Interatividade e Animação</div>
+                <div class="subtitle">Transições,
+            transformações e animações</div>
+            </div>
+            </div>
+        </div>
+        <div class="menu-toggle" aria-hidden="false">
+            <button
+            class="btn" id="open-menu"
+            aria-controls="side-menu"
+            aria-expanded="false">
+            Abrir Menu
+        </button>
+        <button class="btn" id="auto-breathe" title="Ativar Respiração">Auto
+            Breath</button>
+        </div>
+        <div id="side-menu" class="side-menu" aria-
+        hidden="true">
+        <nav aria-label="Navegação da Aula">
+        <a href="#recap">Recap</a>
+        <a href="#transitions">Transitions</a>
+        <a href="#animations">Animationbs</a>
+        <a href="#project">Projeto</a>
+        </nav>
+    </div>
+      <div style="margin-top:18px;color:var(--muted);font-size:13px">
+        <strong>Reflexões</strong>
+        <ul style="padding-left:18px;margin:8px 0 0 0;color:var(--muted)">
+          <li>Quando o movimento distrai?</li>
+          <li>Transform vs Margin</li>
+          <li>Respeitar prefers-reduced-motion</li>
+        </ul>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="section-title">
+        <div>
+          <h1>A Magia da Interatividade</h1>
+          <p class="lead">Do botão que respira ao troféu que brilha — exemplos práticos e acessíveis.</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="btn" id="mark-winner" aria-pressed="false">Marcar Vencedor</button>
+          <button class="btn" id="reveal-names">Revelar Nomes</button>
+        </div>
+      </div>
+      <section class="grid" aria-label="Exemplos interativos">
+        <!-- Botão que respira -->
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <h3 style="margin:0 0 6px 0;font-size:13px">Botão que Respira</h3>
+          <button class="btn-breathe" id="breathe-btn">Clique-me</button>
+          <button class="btn-breathe auto" id="breathe-auto">Respiração Automática</button>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px 0;font-size:13px">Card de Jogador</h3>
+          <div class="card" id="player-card" tabindex="0" role="group" aria-label="Jogador 1">
+            <div class="avatar">JG</div>
+            <div class="meta">
+              <h4>Jogador 1</h4>
+              <p>Posição: Atacante • Habilidade: Drible</p>
+            </div>
+            <div style="font-size:12px;color:var(--muted)">Nível 9</div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px 0;font-size:13px">Bola Pulsante</h3>
+          <div class="field" aria-hidden="false">
+            <div class="ball" role="img" aria-label="Bola pulsante"></div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px 0;font-size:13px">Troféu</h3>
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="trophy" id="trophy" aria-hidden="false">🏆</div>
+            <div style="font-size:13px;color:var(--muted)">Grande Final</div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px 0;font-size:13px">Caminho do Time</h3>
+          <div class="path" id="path">
+            <div class="step"></div>
+            <div class="step"></div>
+            <div class="step"></div>
+            <div class="step"></div>
+            <div class="step"></div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px 0;font-size:13px">Nomes (Fade-in)</h3>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="fade-in" id="team-a">Time A</div>
+            <div class="fade-in" id="team-b">Time B</div>
+            <div class="fade-in" id="final">Finalistas</div>
+          </div>
+        </div>
+      </section>
+      <section style="margin-top:20px">
+        <h3 style="margin:0 0 8px 0;font-size:14px">Checklist Rápido</h3>
+        <ul style="color:var(--muted);padding-left:18px">
+          <li>Use <strong>transform</strong> e <strong>opacity</strong> para animações fluidas.</li>
+          <li>Evite animar propriedades que forçam reflow (width/height/top/left).</li>
+          <li>Respeite <code>prefers-reduced-motion</code> para acessibilidade.</li>
+          <li>Use <strong>transition</strong> para A→B e <strong>@keyframes</strong> para sequências.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
